@@ -1,0 +1,17 @@
+# Proteção adicional; não substitui revisão antes do commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets/
+clients/
+private/
+reports-private/
+logs/
+.claude/settings.local.json
+.codex/auth.json
+.DS_Store
