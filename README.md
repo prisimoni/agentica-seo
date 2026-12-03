@@ -4,9 +4,9 @@
 
 [Website](https://agenticaseo.com/) · [Professional portfolio](https://priscillasimoni.com/) · [LinkedIn](https://www.linkedin.com/in/priscillasimoni/)
 
-## What I build
+## Engineering profile
 
-I design digital systems that help organizations make their content easier to discover, understand and validate across traditional search engines and AI-powered answer systems.
+I build and test digital products that combine technical SEO, AI Search, workflow automation and accessible web engineering. This portfolio is designed to show what I can already deliver, what I am actively validating and how I turn experiments into reliable systems.
 
 My work combines:
 
@@ -15,6 +15,17 @@ My work combines:
 - **Web engineering:** semantic HTML, CSS, JavaScript, WordPress, React/TypeScript and accessible interfaces.
 - **Applied AI:** workflow automation, controlled tool use, MCP experiments, prompt systems and human review.
 - **Measurement:** Google Search Console, GA4, crawler exports, technical validation and reproducible evidence.
+
+## How to read this portfolio
+
+| Stage | Meaning |
+| --- | --- |
+| Production experience | Delivered in professional work; public details are sanitized |
+| Functional prototype | Working product or public demonstration |
+| Engineering experiment | Tested implementation with documented limitations |
+| Learning roadmap | Skill currently being developed; not presented as production mastery |
+
+This distinction prevents roadmap items, experiments and production experience from being presented as equivalent evidence.
 
 ## Current engineering direction
 
@@ -32,26 +43,30 @@ Technologies listed in this section represent the active development roadmap. Co
 
 ## Selected projects
 
-### Agentic SEO/GEO Audit Lab — in development
+### Agentic SEO Multi-Agent Lab — in development
 
-A portfolio system for validating SEO data, identifying evidence-backed findings and producing human-reviewed recommendations.
+A controlled multi-agent environment for technical SEO, GEO/AEO and evidence-based reporting. The architecture separates deterministic validation, specialist analysis, orchestration, evaluation and human approval.
 
 Planned public scope:
 
-- sanitized or synthetic Search Console data;
-- deterministic input validation;
-- specialized SEO and GEO/AEO analysis stages;
+- sanitized or synthetic search and crawl data;
+- explicit agent responsibilities and state;
 - structured findings with evidence, severity and confidence;
-- human approval before report generation;
-- reproducible evaluation cases.
+- MCP-style tools with constrained permissions;
+- human approval before external or consequential actions;
+- evaluation cases for successful and failed executions.
 
 ### Agêntica Radar
 
 AI Search and organic visibility diagnostic product developed with TypeScript, React, Tailwind CSS, Cloudflare Workers and D1. It organizes technical, content and AI visibility signals into project-level dashboards.
 
-### Crawl Budget Autopilot
+### Prune Agêntica SEO
 
-A product experiment for analyzing imported search and crawl data, indexation signals and the discoverability of important pages.
+A TypeScript product prototype for organizing SEO work, technical evidence and repeatable operational flows. The public case documents product decisions without exposing customer data or private integrations.
+
+### Crawl Guardian
+
+A functional product for analyzing imported crawl data, identifying crawl waste and prioritizing SEO findings without changing the source website automatically.
 
 [Live demonstration](https://crawl-budget-autopilot.lovable.app/)
 
@@ -61,25 +76,18 @@ A human-centered product created from the experience of moving countries without
 
 [Live product](https://saude-em-viagem.lovable.app/)
 
-### GrowthOffice Technical SEO Case
+### Sanitized delivery cases
 
-Sanitized case study covering crawlability, indexability, JavaScript rendering, structured data, accessibility and performance.
+Public summaries of professional delivery across e-commerce migrations, B2B technology, WordPress, accessibility, GEO/AEO and AI-assisted operations. Names, analytics exports, credentials and proprietary implementations are deliberately omitted.
 
-[View repository](https://github.com/prisimoni/growthoffice-seo-case)
+[View sanitized cases](projects/sanitized-delivery-cases.md)
 
-## Public repository structure
+## Portfolio documentation
 
-```text
-.
-├── README.md
-├── SECURITY.md
-├── architecture.md
-├── quality-checklist.md
-├── accessible-card.html
-└── organization.schema.example.json
-```
-
-This repository documents architecture decisions and safe demonstrations. It does not reproduce proprietary production systems or client data.
+- [Project portfolio](projects/README.md)
+- [Engineering evidence matrix](docs/engineering-evidence.md)
+- [AI engineering roadmap](docs/ai-engineering-roadmap.md)
+- [OpenAI AI Foundations learning record](docs/learning/openai-ai-foundations.md)
 
 ## Engineering principles
 
@@ -90,6 +98,7 @@ This repository documents architecture decisions and safe demonstrations. It doe
 - Least-privilege tools and protected credentials.
 - Explicit separation between observed data, inference and recommendation.
 - Reproducible tests for success and failure cases.
+- Client isolation and privacy by design.
 
 ## Background
 
@@ -99,7 +108,7 @@ I hold a degree in Computer Engineering and postgraduate studies in Artificial I
 
 ## En español
 
-Especialista sénior en SEO técnico, GEO/AEO, desarrollo web y automatización con IA. Diseño sistemas digitales rastreables, accesibles y orientados a evidencia, integrando estrategia, datos, arquitectura de información y supervisión humana.
+Especialista sénior en SEO técnico, GEO/AEO, desarrollo web y automatización con IA. Diseño y pruebo sistemas digitales rastreables, accesibles y orientados a evidencia, integrando estrategia, datos, arquitectura de información y supervisión humana.
 
 ## Security and privacy
 
